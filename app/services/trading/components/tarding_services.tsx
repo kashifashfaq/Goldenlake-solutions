@@ -6,27 +6,39 @@ import Link from "next/link";
 function Trading_services() {
   return (
     <div className='overflow-hidden'>
-      <section className="lg:w-9/12 lg:mt-20 lg:m-auto p-4 ">
-        <h2 className="text-2xl md:text-3xl font-bold text-purple-800 mb-4 text-center">Our Trading and Distribution Management System</h2>
-        <p className="text-gray-700 mb-4 text-justify">
-          Trading and Distribution system lets companies control sales, purchases, transportation, inventories, and finance with complete solutions. The system also fits all supply chain and vendor management processes, allowing users to save and access data quickly and simply.
-        </p>
-        <ul className="list-disc pl-6 space-y-2 text-gray-700">
-          <li>Good customer and supplier communication depends on contact management.</li>
-          <li>Supply chain management tools will help you arrange and simplify your purchases.</li>
-          <li>BI-driven (Business Intelligence) reporting gives you insightful business analysis.</li>
-          <li>Tools for inventory planning will assist you in balancing your goods and maximizing storage.</li>
-        </ul>
-        <p className="text-gray-700 mb-4 mt-5 text-justify">
-          With its modern characteristics and integration with operations, the trading and distribution system could enable you to flourish and survive in the competitive sector. It’s also linked with accounting and material planning to provide real-time, practical reports.
-        </p>
-      </section>
+   <div className="lg:w-10/12 lg:m-auto p-4 mt-10">
+  <div className="flex flex-col lg:flex-row items-center gap-8 mt-20">
 
+    {/* Left Column: Image */}
+    <div className="lg:w-1/2 flex justify-center">
       <img
-        src="/dashboard2.png"
+        src="/img1.webp"
         alt="Expert Advice"
-        className="mx-auto w-full max-w-[720px] mt-10 rounded-lg shadow-md"
+        className="rounded-lg shadow-md w-full max-w-[500px] md:h-[60vh]"
       />
+    </div>
+
+    {/* Right Column: Text */}
+    <section className="lg:w-1/2">
+      <h2 className="text-2xl md:text-3xl font-bold text-purple-800 mb-4">
+        Our Trading and Distribution Management System
+      </h2>
+      <p className="text-gray-700 mb-4 text-justify">
+        Trading and Distribution system lets companies control sales, purchases, transportation, inventories, and finance with complete solutions. The system also fits all supply chain and vendor management processes, allowing users to save and access data quickly and simply.
+      </p>
+      <ul className="list-disc pl-6 space-y-2 text-gray-700">
+        <li>Good customer and supplier communication depends on contact management.</li>
+        <li>Supply chain management tools will help you arrange and simplify your purchases.</li>
+       
+      </ul>
+      <p className="text-gray-700 mb-4 mt-5 text-justify">
+        With its modern characteristics and integration with operations, the trading and distribution system could enable you to flourish and survive in the competitive sector. It’s also linked with accounting and material planning to provide real-time, practical reports.
+      </p>
+    </section>
+
+  </div>
+</div>
+  
 
 
       <div className="p-4 lg:p-8 min-h-96">
@@ -43,7 +55,8 @@ function Trading_services() {
           </div>
 
           <div className="flex items-center justify-center">
-            <img src="/dashboard2.png" alt="Trading Dashboard" className="rounded-xl shadow-md w-96 md:w-10/12" />
+            <img src="/dashboard2.png" alt="Trading Dashboard"         className="rounded-lg shadow-md w-full max-w-[500px] h-[40vh]"
+ />
           </div>
         </div>
       </div>

@@ -115,10 +115,10 @@ const Footer = () => {
           </h3>
           <ul className="space-y-3 text-sm">
             <li className="flex items-center">
-              <Mail className="mr-2 w-5 h-5" /> goldenlake151342@gmail.com
+              <Mail className="mr-2 w-5 h-5" /> Goldenlakesolutions@gmail.com
             </li>
             <li className="flex items-center">
-              <Phone className="mr-2 w-5 h-5" /> +92186271612
+              <Phone className="mr-2 w-5 h-5" /> +923182441047
             </li>
 
             <li className="flex items-start">

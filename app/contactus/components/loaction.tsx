@@ -15,43 +15,55 @@ const FrenchMenu = () => {
   <div className="container mx-auto py-10">
     {/* Heading */}
     <div className="mb-8 text-start">
-      <h1 className="text-4xl text-center md:text-5xl font-semibold text-purple-900 dark:text-white">
+      <h1 className="text-4xl text-center md:text-5xl font-semibold text-purple-900">
       Our Location
       </h1>
      
     </div>
 
     {/* Menu Grid */}
-    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 px-4 md:px-0">
-      {menuItems.map((item, index) => (
-        <div key={index} className="flex flex-col rounded-lg shadow-lg overflow-hidden">
-          {/* Image */}
-          <div className="relative h-60">
-            <img
-              src={item.image}
-              alt={item.title}
-              className="w-full h-full object-cover object-bottom"
-            />
-          </div>
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 px-4 sm:px-6 lg:px-0">
+  {menuItems.map((item, index) => (
+    <div
+      key={index}
+      className="flex flex-col rounded-lg shadow-lg overflow-hidden bg-white dark:bg-gray-900"
+    >
+      {/* Image */}
+      <div className="relative h-48 sm:h-56 md:h-60">
+        <img
+          src={item.image}
+          alt={item.title}
+          className="w-full h-full object-cover object-bottom"
+        />
+      </div>
 
-          {/* Card Content */}
-          <div className="relative -mt-12 mx-auto w-72 h-72 bg-purple-700 dark:bg-gray-800 text-white p-6 flex flex-col justify-center rounded-lg shadow-md">
-            <p className="text-sm italic mb-2 text-start">{item.type}</p>
-            <h2 className="text-xl font-semibold text-start mb-4">{item.title}</h2>
+      {/* Card Content */}
+      <div className="relative -mt-10 sm:-mt-12 mx-auto w-[90%] sm:w-72 bg-purple-700  text-white p-5 sm:p-6 flex flex-col justify-center rounded-lg shadow-md">
+        <p className="text-xs sm:text-sm italic mb-2 text-start">
+          {item.type}
+        </p>
 
-            {/* Contact Info with Text Start */}
-            <div className="flex flex-col text-start space-y-4">
-              <p className="flex items-center gap-2">
-                <Phone className="h-5 w-5" /> +92186271612
-              </p>
-              <p className="flex items-center gap-2">
-                <Mail className="h-5 w-5" />goldenlake151342@gmail.com
-              </p>
-            </div>
-          </div>
+        <h2 className="text-lg sm:text-xl md:text-sm xl-text-xl font-semibold text-start mb-4">
+          {item.title}
+        </h2>
+
+        {/* Contact Info */}
+        <div className="flex flex-col text-start md:text-sm xl-text-xl  space-y-3 sm:space-y-4 text-sm sm:text-base">
+          <p className="flex items-center gap-2">
+            <Phone className="h-4 w-4 sm:h-5 sm:w-5" />
+            +92 318 2441047
+          </p>
+
+          <p className="flex items-center gap-2 md:text-sm xl-text-xl  break-all">
+            <Mail className="h-4 w-4 sm:h-5 sm:w-5" />
+            goldenlakesolutions@gmail.com
+          </p>
         </div>
-      ))}
+      </div>
     </div>
+  ))}
+</div>
+
     
   </div>
 </div>
